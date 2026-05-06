@@ -8,10 +8,10 @@ export async function GET() {
 }
 
 export async function POST(request) {
-  const { title } = await request.json();
+  const { title, due_date } = await request.json();
   const result = await pool.query(
-    'INSERT INTO todos (title) VALUES ($1) RETURNING *',
-    [title]
+    'INSERT INTO todos (title, due_date) VALUES ($1, $2) RETURNING *',
+    [title, due_date || null]
   );
   return Response.json(result.rows[0], { status: 201 });
 }
