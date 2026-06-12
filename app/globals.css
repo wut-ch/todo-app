@@ -5,6 +5,14 @@
   --foreground: #171717;
 }
 
+/* BOSS Zhipin theme (used by /zhipin pages) */
+@theme {
+  --color-brand: #00bebd;
+  --color-brand-dark: #00a2a1;
+  --color-brand-light: #e6f9f9;
+  --color-salary: #fe574a;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
